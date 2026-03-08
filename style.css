@@ -1,0 +1,82 @@
+body{
+    background-color: gray;
+    margin: 0;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.main{
+    background-color: #FFFFFF;
+    padding: 40px;
+    width: fit-content;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+}
+#container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#container textarea{
+    outline: none;
+padding: 20px;
+width: 320px;
+height: 160;
+margin: 10px;
+border-radius: 10px;
+border: 2px black solid;
+resize: none;
+}
+/* .txta_1{
+    position: relative;
+} */
+#container textarea::placeholder{
+    text-align: center;
+    font-size: x-large;
+}
+.txta{
+    position: relative;
+}
+.txta_2{
+    position: absolute;
+    bottom: 10px;
+    right: 20px;
+}
+.maxc{
+    margin-right:150px;
+    margin-bottom: 50px;
+}
+.main_1{
+    display: flex;
+    width:300px;
+    justify-content:space-between;
+}
+.main_1 button{
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: black;
+}
+.main_sub{
+    background-color: greenyellow;
+}
+.main_ref{
+    background-color: red;
+}
+.main_sub:hover{
+    cursor: pointer;
+    color: red;
+}
+.main_ref:hover{
+cursor: pointer;
+color: greenyellow;
+}
+.txta_1{
+    text-align: left;
+    justify-content:left ;
+}
